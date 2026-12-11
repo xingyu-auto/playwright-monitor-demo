@@ -6,6 +6,22 @@ An unattended, production-oriented web price and stock monitoring tool built wit
 
 ---
 
+## Preview Sample Output
+
+![Round 2 Executive Report Preview](samples/report_preview.png)
+
+Watch the 75-second narrated HD walkthrough directly below:
+
+https://github.com/user-attachments/assets/1775b691-0de5-4d2d-93a5-abe201768ac4
+
+Or inspect the generated Round 2 artifacts directly:
+
+- **[samples/report.xlsx](samples/report.xlsx)** — Complete 3-sheet workbook showing price increases (`+10.0%`), decreases (`-7.6%`), out-of-stock alerts, selector drift (`PARSE_ERROR`), HTTP 200 soft-block detection, and site circuit breaking.
+- **[samples/screenshots/](samples/screenshots/)** — Automatically captured evidence screenshots referenced by the workbook.
+- **[samples/demo.mp4](samples/demo.mp4)** — Downloadable copy of the walkthrough video.
+
+---
+
 ## Key Engineering Highlights
 
 - **CSV-Driven Maintenance**: Non-technical operators add or remove targets by editing a UTF-8 CSV file—no code changes required.
@@ -69,22 +85,6 @@ The repository includes **406 offline automated tests** (zero external network d
 pip install -e ".[test]"
 pytest
 ```
-
----
-
-## Preview Sample Output
-
-![Round 2 Executive Report Preview](samples/report_preview.png)
-
-Watch the 75-second narrated HD walkthrough directly below:
-
-https://github.com/user-attachments/assets/1775b691-0de5-4d2d-93a5-abe201768ac4
-
-Or inspect the generated Round 2 artifacts directly:
-
-- **[samples/report.xlsx](samples/report.xlsx)** — Complete 3-sheet workbook showing price increases (`+10.0%`), decreases (`-7.6%`), out-of-stock alerts, selector drift (`PARSE_ERROR`), HTTP 200 soft-block detection, and site circuit breaking.
-- **[samples/screenshots/](samples/screenshots/)** — Automatically captured evidence screenshots referenced by the workbook.
-- **[samples/demo.mp4](samples/demo.mp4)** — Downloadable copy of the walkthrough video.
 
 ---
 
