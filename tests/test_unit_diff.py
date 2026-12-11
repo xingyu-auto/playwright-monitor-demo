@@ -1,4 +1,4 @@
-"""Change detection and baseline update (spec 3.4 + 3.6). Table driven."""
+"""Change detection and baseline update (spec 3.4 change-type table + 3.6). Table driven."""
 
 from __future__ import annotations
 
@@ -96,7 +96,7 @@ def test_price_delta(current, prev, delta, pct):
     assert price_delta(d(current), d(prev)) == (d(delta), d(pct))
 
 
-# ------------------------------------------------------------------ baseline update (3.4 / 3.6)
+# ------------------------------------------------------------------ baseline update (3.4 baseline fields / 3.6)
 
 def _upd(bl, status, price, stock, currency="USD", run="r1"):
     return update_baseline(bl, "SKU-1", status, d(price), currency, stock, "2026-12-11T12:00:00+08:00", run)

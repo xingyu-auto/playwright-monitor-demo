@@ -1,4 +1,4 @@
-"""Export read-back (spec 3.5, 6 item 4 ): columns, fills, injection guards, names, summary."""
+"""Export read-back (spec 3.5, 6 item 4 export read-back): columns, fills, injection guards, names, summary."""
 
 from __future__ import annotations
 
@@ -202,7 +202,7 @@ def test_csv_bom_and_prefix_rules(exported):
         (8, "a b:c*d?e\"f<g>h|i\\j/k", "008_abcdefghijk.png"),
         (9, "!!!", "009_item.png"),
         (10, "X" * 60, "010_" + "X" * 40 + ".png"),
- (11, "-1", "011_-1.png"),
+        (11, "\u540d\u79f0-1", "011_-1.png"),  # non-ASCII (CJK) characters are dropped
     ],
 )
 def test_screenshot_name_safe(seq, sku, expected):

@@ -1,4 +1,4 @@
-"""Price parsing (spec 3.4 ). Table driven."""
+"""Price parsing (spec 3.4 price parsing). Table driven."""
 
 from __future__ import annotations
 

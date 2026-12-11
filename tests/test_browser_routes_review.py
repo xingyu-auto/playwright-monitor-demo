@@ -1,6 +1,6 @@
-"""Browser / runner regressions from the 2026-12-11 development review (/20261211_MVP).
+"""Browser / runner regressions from the 2026-12-11 development review (2026-12-11).
 
-Spec: §3.4 + , §4.1 , §4.2 .
+Spec: §3.4 price expressions + stock wording, §4.1 field wait, §4.2 login detection and challenge grace.
 New demo routes requested from the code session: /test/challenge/self-redirect?status=,
 /test/field/sidebar-oos?ms=.
 """

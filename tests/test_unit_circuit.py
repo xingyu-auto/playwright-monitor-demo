@@ -1,4 +1,4 @@
-"""Site circuit breaker (spec 3.3 + 4.3). Pure state machine, no clock needed."""
+"""Site circuit breaker (spec 3.3 circuit column + 4.3). Pure state machine, no clock needed."""
 
 from __future__ import annotations
 

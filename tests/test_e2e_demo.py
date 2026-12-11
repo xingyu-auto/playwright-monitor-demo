@@ -1,4 +1,4 @@
-"""Two-round demo end to end (spec 2.1 + 6 item 2), packaged demo list, temp dirs.
+"""Two-round demo end to end (spec 2.1 demo list + 6 item 2), packaged demo list, temp dirs.
 
 Per-round duration (<= 20 s target) is recorded as a junit property, not asserted.
 """

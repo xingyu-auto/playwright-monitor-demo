@@ -1,4 +1,4 @@
-"""Run reliability (spec 3.2 lock, 3.6 commit order, 3.7 exit codes, 6 item 4 )."""
+"""Run reliability (spec 3.2 lock, 3.6 commit order, 3.7 exit codes, 6 item 4 run reliability)."""
 
 from __future__ import annotations
 

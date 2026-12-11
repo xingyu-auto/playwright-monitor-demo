@@ -76,7 +76,7 @@ pytest
 
 ![Round 2 Executive Report Preview](samples/report_preview.png)
 
-Watch the 1-minute narrated HD walkthrough directly below:
+Watch the 75-second narrated HD walkthrough directly below:
 
 https://github.com/user-attachments/assets/1775b691-0de5-4d2d-93a5-abe201768ac4
 
