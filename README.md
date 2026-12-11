@@ -74,11 +74,15 @@ pytest
 
 ## Preview Sample Output
 
-Don't want to install anything yet? Preview the included Round 2 outputs directly:
+Watch the 1-minute narrated HD walkthrough directly below:
 
-- **[samples/demo.mp4](samples/demo.mp4)** — 1-minute narrated HD walkthrough (terminal run, KPI dashboard, price/stock diffs, and soft-block evidence).
+https://github.com/user-attachments/assets/1775b691-0de5-4d2d-93a5-abe201768ac4
+
+Or inspect the generated Round 2 artifacts directly:
+
 - **[samples/report.xlsx](samples/report.xlsx)** — Complete 3-sheet workbook showing price increases (`+10.0%`), decreases (`-7.6%`), out-of-stock alerts, selector drift (`PARSE_ERROR`), HTTP 200 soft-block detection, and site circuit breaking.
 - **[samples/screenshots/](samples/screenshots/)** — Automatically captured evidence screenshots referenced by the workbook.
+- **[samples/demo.mp4](samples/demo.mp4)** — Downloadable copy of the walkthrough video.
 
 ---
 
