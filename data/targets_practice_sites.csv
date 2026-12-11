@@ -1,0 +1,9 @@
+sku_id,name,site_group,url,expected_currency,price_selector,stock_selector
+BOOKS-01,A Light in the Attic (BooksToScrape GBP),books_toscrape,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,GBP,.product_main .price_color,.product_main .availability
+WOO-01,Chaz Kangeroo Hoodie (ScrapingCourse Sandbox),scrapingcourse_woo,https://www.scrapingcourse.com/ecommerce/product/chaz-kangeroo-hoodie/,USD,.summary .price,
+WEBSCR-01,Electronics Product #1 (WebScraper Test Site),webscraper_io,https://webscraper.io/test-sites/e-commerce/allinone/product/1,USD,.caption .price,
+OXY-01,Zelda Ocarina of Time (Oxylabs Sandbox EUR),oxylabs_sandbox,https://sandbox.oxylabs.io/products/1,EUR,.price,
+TRIC-01,14.1-inch Laptop (Tricentis Demo Shop),tricentis_shop,https://demowebshop.tricentis.com/141-inch-laptop,USD,.product-price span,
+AUTOEX-01,Blue Top (AutomationExercise Practice),automationexercise,https://automationexercise.com/product_details/1,INR,.product-information span span,
+LAMBDA-01,HTC Touch HD (LambdaTest Playground),lambdatest_opencart,https://ecommerce-playground.lambdatest.io/index.php?route=product/product&product_id=28,USD,.price-new,
+QUOTE-01,Login Wall Check (QuotesToScrape Practice),quotes_portal,https://quotes.toscrape.com/login,USD,.product-price,

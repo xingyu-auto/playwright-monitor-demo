@@ -1,0 +1,31 @@
+# Python & virtualenv
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Runtime outputs & state
+output/
+
+# Playwright & OS temp
+playwright-report/
+test-results/
+*.tmp
+*.log
+*.swp
+~$*
+.DS_Store
+Thumbs.db
+
+# Build & distribution
+build/
+dist/

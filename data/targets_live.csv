@@ -1,0 +1,6 @@
+sku_id,name,site_group,url,expected_currency,price_selector,stock_selector
+BK-1000,A Light in the Attic,books_toscrape,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,GBP,.product_main .price_color,.product_main .availability
+BK-999,Tipping the Velvet,books_toscrape,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,GBP,.product_main .price_color,.product_main .availability
+BK-998,Soumission,books_toscrape,https://books.toscrape.com/catalogue/soumission_998/index.html,GBP,.product_main .price_color,.product_main .availability
+BK-997,Sharp Objects,books_toscrape,https://books.toscrape.com/catalogue/sharp-objects_997/index.html,GBP,.product_main .price_color,.product_main .availability
+BK-996,Sapiens: A Brief History of Humankind,books_toscrape,https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html,GBP,.product_main .price_color,.product_main .availability

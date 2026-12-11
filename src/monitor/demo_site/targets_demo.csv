@@ -1,0 +1,10 @@
+sku_id,name,site_group,url,expected_currency,price_selector,stock_selector
+SKU-101,Industrial Relay 24V,supplier_a,http://127.0.0.1:8765/supplier-a/p/101,USD,.product-price,.stock-status
+SKU-102,Proximity Sensor M12,supplier_a,http://127.0.0.1:8765/supplier-a/p/102,USD,.product-price,.stock-status
+SKU-103,PLC Expansion Module,supplier_a,http://127.0.0.1:8765/supplier-a/p/103,USD,.product-price,.stock-status
+SKU-104,Servo Drive 400W,supplier_a,http://127.0.0.1:8765/supplier-a/p/104,USD,.product-price,.stock-status
+SKU-105,Cable Gland M20 (redesigned page),supplier_a,http://127.0.0.1:8765/supplier-a/p/105,USD,.product-price,.stock-status
+SKU-201,Pneumatic Valve 5/2,supplier_b,http://127.0.0.1:8765/supplier-b/p/201,USD,.product-price,.stock-status
+SKU-202,Air Filter Regulator,supplier_b,http://127.0.0.1:8765/supplier-b/p/202,USD,.product-price,.stock-status
+SKU-301,Linear Guide Rail 500mm,supplier_c,http://127.0.0.1:8765/supplier-c/p/301,USD,.product-price,.stock-status
+SKU-302,Ball Screw 1605,supplier_c,http://127.0.0.1:8765/supplier-c/p/302,USD,.product-price,.stock-status
