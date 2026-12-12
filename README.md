@@ -25,7 +25,7 @@ Or inspect the generated Round 2 artifacts directly:
 ## Key Engineering Highlights
 
 - **CSV-Driven Maintenance**: Non-technical operators add or remove targets by editing a UTF-8 CSV file—no code changes required.
-- **10-State Failure Classification**: Distinguishes `OK`, `OUT_OF_STOCK`, `PARSE_ERROR` (missing/ambiguous selector, unparseable price, currency mismatch), `NOT_FOUND`, `NETWORK_ERROR`, `RATE_LIMITED` and `ACCESS_DENIED` (including empty-body HTTP 429/403 responses), `AUTH_REQUIRED`, `BLOCKED_CHALLENGE` (including HTTP 200 soft blocks), and `SKIPPED_CIRCUIT_OPEN`.
+- **10-State Result Classification**: Distinguishes `OK`, `OUT_OF_STOCK`, `PARSE_ERROR` (missing/ambiguous selector, unparseable price, currency mismatch), `NOT_FOUND`, `NETWORK_ERROR`, `RATE_LIMITED` and `ACCESS_DENIED` (including empty-body HTTP 429/403 responses), `AUTH_REQUIRED`, `BLOCKED_CHALLENGE` (including HTTP 200 soft blocks), and `SKIPPED_CIRCUIT_OPEN`.
 - **Per-Site Circuit Breaker & Evidence Screenshots**: Stops hitting a site group immediately after a block/rate limit/auth failure and saves full-page screenshots for actionable failures.
 - **Deterministic History Diff & Atomic Baseline**: Computes price deltas, percentage changes, and stock transitions (`PRICE_UP`, `PRICE_DOWN`, `WENT_OUT_OF_STOCK`, `BACK_IN_STOCK`) with `Decimal` arithmetic; updates the baseline atomically only after reports succeed.
 - **Executive Excel + Automation Outputs**:
